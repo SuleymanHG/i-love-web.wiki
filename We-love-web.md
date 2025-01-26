@@ -1,0 +1,11 @@
+## Emiel van Betsbrugge  
+Emiel is een WebGL-developer bij **Active Theory**, een bureau dat gespecialiseerd is in het creëren van interactieve ervaringen zoals games, installaties en innovatieve websites. Hij heeft meegewerkt aan iconische projecten zoals *Spotify Wrapped* en de *Patronus Quiz* van Harry Potter. Tijdens zijn talks deelt hij inzichten over hoe web development projecten tot stand komen, van conceptfase tot eindproduct, en hoe technologie en creativiteit samenkomen om indrukwekkende digitale ervaringen te bouwen.  
+
+## Dave Bitter  
+Dave Bitter is **Senior Front-end Consultant bij iO** en een veelgevraagd spreker op internationale conferenties. Hij is een **Google Developer Expert** en heeft zich gespecialiseerd in **AI-gedreven voice interfaces**. Met zijn diepgaande kennis van kunstmatige intelligentie laat hij zien hoe voice technologie de gebruikerservaring op het web kan verbeteren en welke rol AI speelt in de toekomst van digitale interactie.  
+
+## Nicolas Garnier  
+Nicolas is een **creatieve developer** die animatie en interactie inzet om verhalen te vertellen. Hij laat zich inspireren door de natuur en de content zelf om digitale ervaringen tot leven te brengen. Zijn unieke aanpak combineert techniek en kunst op een manier die design en storytelling naar een hoger niveau tilt.  
+
+## Dion Pieters  
+Dion is een actief lid van de **We Love Web**-beweging en deelt zijn passie voor web development met anderen. Hij motiveert ontwikkelaars om technologie op een creatieve en inclusieve manier toe te passen en inspireert met zijn innovatieve blik op het web.  
