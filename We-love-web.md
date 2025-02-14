@@ -14,6 +14,8 @@ Dion is een actief lid van de **We Love Web**-beweging en deelt zijn passie voor
 
 # Semester 2
 
+## Kilian Valkhof
+
 [Kilian Valkhof](https://kilianvalkhof.com/) is een developer die een browser heeft gebouwd genaamd [Polypane](https://polypane.app/).
 
 Polypane het resultaat van 20 jaar ervaring met pieken en dalen. Alles begint met iets kleins. Hij heeft 11 jaar geleden zijn eerste site gemaakt, met FrontPage. Het nadeel met frontpage was dat wat je in frontpage zag niet overeen kwam met wat je ziet in je browser. 
@@ -21,3 +23,37 @@ Polypane het resultaat van 20 jaar ervaring met pieken en dalen. Alles begint me
 Kilian was al toen hij 12 was begonnen met geld verdienen met banner ads op website, waar hij per click 15 cent kon verdienen.
 
 Hij heeft van 16 tot 30 jaar besteed aan zijn bedrijf, waar hij websites ging maken voor anderen.
+
+Hij heeft vele tools gemaak hier een paar:
+* SenseCss framework 
+* Grafico javascript charting libary
+* Trimage, een image compressor
+* f.lux, een tools die je scherm geler maakt naarmate de dag, zodat je minder last krijgt van je ogen
+* FromScratch, een text editor die automatisch saved nadat je wat hebt getypt
+
+### Polypane 0.0
+Kilian was toen begonnen met het ontwerpen in Sketch, toen had je nog geen tools zoals figma etc. Je kon voor het eerst alle soorten schermen hun design op 1 plek zien. 
+
+Dit kon niet in je browser, door dit probleem ontstond het idee van Polypane. Tot 2017 was Kilian alleen zelf bezig met Polyplane dus het was gebaseerd op zijn workflow. na feedback die hij heeft gekregen van andere heeft hij nieuwe functies toegevoegd. 
+
+In 2019 was hij bezig met polypane 1.0, hier komen veel dingen bij licentie, overeenkomsten, bedrijf opzetten etc. Het had heel erg geholpen dat hij hiervoor een bedrijf had, dus hij had al heel veel ervaring in het hebben van een bedrijf.
+
+### Technieken
+De basis van Polypane is Electron, dus chromium en node.
+
+Plypane bestaat uit:
+* React
+* Bakken aan Javascript
+
+Communicatie
+* react state
+* Inter Process Communication (ipc)
+* Message bus
+* Message Ports
+* Chrome Devtools protocol
+
+
+
+
+
+
