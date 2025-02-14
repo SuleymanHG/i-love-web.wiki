@@ -1,3 +1,5 @@
+# Semester 1
+
 ## Emiel van Betsbrugge  
 Emiel is een WebGL-developer bij **Active Theory**, een bureau dat gespecialiseerd is in het creëren van interactieve ervaringen zoals games, installaties en innovatieve websites. Hij heeft meegewerkt aan iconische projecten zoals *Spotify Wrapped* en de *Patronus Quiz* van Harry Potter. Tijdens zijn talks deelt hij inzichten over hoe web development projecten tot stand komen, van conceptfase tot eindproduct, en hoe technologie en creativiteit samenkomen om indrukwekkende digitale ervaringen te bouwen.  
 
@@ -9,3 +11,5 @@ Nicolas is een **creatieve developer** die animatie en interactie inzet om verha
 
 ## Dion Pieters  
 Dion is een actief lid van de **We Love Web**-beweging en deelt zijn passie voor web development met anderen. Hij motiveert ontwikkelaars om technologie op een creatieve en inclusieve manier toe te passen en inspireert met zijn innovatieve blik op het web.  
+
+# Semester 2
