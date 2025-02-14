@@ -41,7 +41,7 @@ In 2019 was hij bezig met polypane 1.0, hier komen veel dingen bij licentie, ove
 ### Technieken
 De basis van Polypane is Electron, dus chromium en node.
 
-Plypane bestaat uit:
+Polypane bestaat uit:
 * React
 * Bakken aan Javascript
 
@@ -51,6 +51,16 @@ Communicatie
 * Message bus
 * Message Ports
 * Chrome Devtools protocol
+
+Tijd voor side projects?
+Superposition.design
+fixa11y.com browser extensie voor kleurcontrast
+polypane.cloud 
+polypane go een ipad versie voor polypane.
+
+Advies:
+maak veel side project stop niet met het maken van side projects. Zodat je meerdere manier van werken kan leren, zodat je nieuwe inzichten kan op doen.
+
 
 
 
