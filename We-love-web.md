@@ -16,7 +16,7 @@ Dion is een actief lid van de **We Love Web**-beweging en deelt zijn passie voor
 
 ## Kilian Valkhof
 
-[Kilian Valkhof](https://kilianvalkhof.com/) is een developer die een browser heeft gebouwd genaamd [Polypane](https://polypane.app/).
+[Kilian Valkhof](https://kilianvalkhof.com/) is een developer die een browser heeft gebouwd genaamd [Polypane](https://polypane.app/), die inmiddels al 10 duizenden gebruikers heeft.
 
 Polypane het resultaat van 20 jaar ervaring met pieken en dalen. Alles begint met iets kleins. Hij heeft 11 jaar geleden zijn eerste site gemaakt, met FrontPage. Het nadeel met frontpage was dat wat je in frontpage zag niet overeen kwam met wat je ziet in je browser. 
 
