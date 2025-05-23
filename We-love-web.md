@@ -62,8 +62,15 @@ Advies:
 maak veel side project stop niet met het maken van side projects. Zodat je meerdere manier van werken kan leren, zodat je nieuwe inzichten kan op doen.
 
 
+## Kalok Yeung Freelance Creative Director/Designe
 
+### xytocine
+Een stof dat zorgt voor geluk.
 
+### SoftUI 
+
+### Motion draagt heel erg bij als je iets wil verkopen sinds het een rol speelt bij de user experience. 
+ 
 
 
 
