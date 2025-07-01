@@ -54,3 +54,10 @@ Vragenlijst sprint 10, 11, 12 - 🫣 😅 🤓 🍗
 1. 2 punten
 1. 3 punten
 1. 2 punten
+
+***
+
+# Reflectie
+Ten opzichte van sprint 10 vond ik de de sprint erna soepeler verlopen. Ik heb in sprint 10 niet veel kunnen doen, ik weet persoonlijk gezegd ook niet waarom. Mede studenten hadden het zelfde van wat ik heb gehoord. Ik heb wel alles wat we in die sprint hebben gehad proberen toe te passen. Denk aan performance audits en technieken om de site te verbeteren in alle aspecten. 
+
+Als ik reflecteer is wat het meest wat in mij opkomt dat ik meer let tijdens het coderen op de punten die vaak voorkomen in de audits die we hebben gedaan, dus ik probeer de technieken to te passen in plaats van later aanpassen.
