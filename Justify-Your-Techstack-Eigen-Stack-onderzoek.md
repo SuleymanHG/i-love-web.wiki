@@ -57,3 +57,23 @@ Met de Nuxt PWA-module bleef eerder bezochte content beschikbaar zonder internet
 
 De uitgevoerde UX-tests tonen aan dat Nuxt + Contentful een sterke gebruikerservaring biedt, vooral op desktop: hoge snelheid, stabiele layout en uitstekende SEO.  
 Op mobiel is de laadtijd nog te verbeteren, voornamelijk door optimalisatie van beeldmateriaal. Ondanks dat presteert de site goed qua toegankelijkheid, gebruiksgemak en consistentie op verschillende devices.  
+
+
+## 2. Developer Experience (DX)
+
+**Aanpak**  
+Om de developer experience van de gekozen tech-stack te onderzoeken, heb ik een klein project opgezet met Nuxt en Contentful.  
+Het doel was om een eenvoudige blogpagina te maken die content ophaalt uit Contentful.  
+Tijdens dit proces heb ik gelet op de installatie, documentatie, duidelijkheid van de structuur en het algemene gebruiksgemak voor een developer.
+
+---
+
+### Installatie en structuur
+
+Het opzetten van een nieuw Nuxt-project ging snel en soepel met het command:
+
+```bash
+npx nuxi init eigen-stack-onderzoek
+npm install
+npm run dev
+
