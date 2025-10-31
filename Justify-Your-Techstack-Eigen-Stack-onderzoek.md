@@ -1,4 +1,4 @@
-## 1. User Experience (UX)
+# 1. User Experience (UX)
 
 **Testaanpak**  
 Om de gebruikerservaring van de gekozen tech-stack (Nuxt + Contentful) te evalueren, zijn meerdere tests uitgevoerd:  
@@ -68,7 +68,7 @@ Tijdens dit proces heb ik gelet op de installatie, documentatie, duidelijkheid v
 
 ---
 
-### Installatie en structuur
+# Installatie en structuur
 
 Het opzetten van een nieuw Nuxt-project ging snel en soepel met het command:
 
@@ -76,4 +76,58 @@ Het opzetten van een nieuw Nuxt-project ging snel en soepel met het command:
 npx nuxi init eigen-stack-onderzoek
 npm install
 npm run dev
+``` 
+
+## 3. Content Management Experience (CX)
+
+**Aanpak**  
+Voor het onderzoeken van de content management experience heb ik gekeken naar hoe eenvoudig het is om content te beheren in Contentful.  
+Ik heb een testomgeving aangemaakt met een content model genaamd *Blog*, met velden voor titel, tekst, afbeelding en slug.  
+Daarnaast heb ik geobserveerd hoe een niet-technische gebruiker (zoals een ouder of familielid) nieuwe items kon toevoegen.
+
+---
+
+# Gebruikservaring van Contentful
+
+**Interface en gebruiksgemak**  
+De gebruikersinterface van Contentful is overzichtelijk en intuïtief.  
+Beheerders werken in een visuele omgeving waar elk veld duidelijk benoemd is, vergelijkbaar met een teksteditor.  
+Het toevoegen van nieuwe content (zoals een blogpost of afbeelding) kost weinig tijd en vereist geen technische kennis.  
+Velden kunnen worden toegevoegd via drag-and-drop en de previewfunctie maakt het eenvoudig om wijzigingen te controleren voordat ze live gaan.
+
+**Toegankelijkheid voor niet-technische gebruikers**  
+Tijdens een korte test met een familielid bleek dat iemand zonder programmeerkennis binnen enkele minuten zelf een blogpost kon aanmaken.  
+Het was duidelijk waar de titel, tekst en afbeelding moesten worden ingevuld.  
+Doordat Contentful de content scheidt van de code, hoeft de gebruiker niet in de Nuxt-omgeving te werken om iets te wijzigen.
+
+**AI-functies**  
+Contentful biedt tegenwoordig ook AI-ondersteuning binnen het platform.  
+Via de ingebouwde AI Assistant kunnen beheerders tekst laten genereren of herschrijven op basis van bestaande content.  
+Daarnaast geeft de AI suggesties voor titels, samenvattingen of SEO-vriendelijke beschrijvingen.  
+Deze functies maken het beheer sneller en helpen gebruikers die moeite hebben met het schrijven of optimaliseren van teksten.
+
+**Flexibiliteit voor ontwikkelaars**  
+Voor developers biedt Contentful een goed gestructureerde API die de content in JSON-formaat levert.  
+Met Nuxt kan deze data eenvoudig worden opgehaald via de Contentful SDK (`client.getEntries()`).  
+Dit maakt het makkelijk om content dynamisch weer te geven zonder de site telkens te hoeven herdeployen.
+
+---
+
+### Beperkingen
+
+Een klein nadeel van Contentful is dat het gratis plan beperkingen heeft, zoals een maximum aantal records en een limiet op API-aanroepen.  
+Daarnaast kan de interface voor beginners wat overweldigend lijken door de vele instellingen.  
+Toch wegen deze minpunten niet op tegen de stabiliteit en gebruiksvriendelijkheid van het systeem.
+
+---
+
+### Conclusie
+
+De content management experience van Contentful is uitstekend.  
+Het platform is gebruiksvriendelijk, overzichtelijk en geschikt voor beheerders zonder technische achtergrond.  
+De nieuwe AI-functies voegen extra waarde toe door het schrijven en optimaliseren van content te versnellen.  
+De scheiding tussen content en code zorgt ervoor dat developers en beheerders onafhankelijk van elkaar kunnen werken.  
+In combinatie met Nuxt vormt Contentful een flexibele en moderne oplossing voor het beheren van dynamische websites.
+
+
 
